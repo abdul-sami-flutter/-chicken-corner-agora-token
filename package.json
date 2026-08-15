@@ -2,6 +2,7 @@
   "name": "chicken-corner-agora-token",
   "version": "1.0.0",
   "dependencies": {
-    "agora-access-token": "^2.0.4"
+    "agora-access-token": "^2.0.4",
+    "stripe": "^17.0.0"
   }
 }
